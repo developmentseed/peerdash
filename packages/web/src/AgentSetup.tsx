@@ -1,7 +1,7 @@
 import { useState } from "react";
 
-const INSTALL = ["/plugin marketplace add yellowcap/peerdash", "/plugin install peerdash@peerdash"];
-const INSTALL_SHELL = "claude plugin marketplace add yellowcap/peerdash && claude plugin install peerdash@peerdash";
+const INSTALL = ["/plugin marketplace add developmentseed/peerdash", "/plugin install peerdash@peerdash"];
+const INSTALL_SHELL = "claude plugin marketplace add developmentseed/peerdash && claude plugin install peerdash@peerdash";
 
 function Command({ text, label }: { text: string; label?: string }) {
   const [copied, setCopied] = useState(false);
@@ -55,7 +55,7 @@ export function AgentSetup({ link }: { link?: string }) {
       <p className="muted small">
         Claude then joins as one more peer: it sees what you select and edits live. It runs on your computer, so nothing goes through a server of
         ours.{" "}
-        <a href="https://github.com/yellowcap/peerdash#use-it-with-claude-code" target="_blank" rel="noreferrer">
+        <a href="https://github.com/developmentseed/peerdash#use-it-with-claude-code" target="_blank" rel="noreferrer">
           More
         </a>
       </p>

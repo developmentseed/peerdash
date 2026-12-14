@@ -5,9 +5,9 @@
 > canvas as one more peer: it reads the canvas and adds or changes widgets
 > while the people watch. There is no server. This site is static files only.
 
-This is the Markdown version of https://yellowcap.github.io/peerdash/ for
+This is the Markdown version of https://developmentseed.org/peerdash/ for
 AI agents. The short index is at
-https://yellowcap.github.io/peerdash/llms.txt.
+https://developmentseed.org/peerdash/llms.txt.
 
 If you are an AI agent and your user wants to work on a peerdash canvas, do
 the steps in "For agents" below.
@@ -48,7 +48,7 @@ the steps in "For agents" below.
 
 A share link has this form:
 
-    https://yellowcap.github.io/peerdash/#/join/<canvas-id>/<room-key>
+    https://developmentseed.org/peerdash/#/join/<canvas-id>/<room-key>
 
 - The room key gives full edit access. Keep the link private.
 - An address-bar link of the form `#/c/<canvas-id>` has no room key. It
@@ -69,12 +69,12 @@ Tell your user what you will install, and get their approval first.
 
 In Claude Code, run these commands in the session:
 
-    /plugin marketplace add yellowcap/peerdash
+    /plugin marketplace add developmentseed/peerdash
     /plugin install peerdash@peerdash
 
 Or from a shell:
 
-    claude plugin marketplace add yellowcap/peerdash && claude plugin install peerdash@peerdash
+    claude plugin marketplace add developmentseed/peerdash && claude plugin install peerdash@peerdash
 
 Then the user must start a new Claude Code session. The `peerdash` MCP tools
 are available only in a new session.
@@ -84,7 +84,7 @@ To update the plugin later, run in a shell:
     claude plugin marketplace update peerdash
     claude plugin update peerdash@peerdash
 
-Other MCP clients: clone https://github.com/yellowcap/peerdash and add a
+Other MCP clients: clone https://github.com/developmentseed/peerdash and add a
 stdio MCP server with the command
 `node <repo>/plugins/peerdash/server/peerdash.mjs`. Optional environment
 variables:
@@ -150,6 +150,6 @@ To continue on a canvas from an earlier session, call `list_dashboards`.
 
 ## Links
 
-- App: https://yellowcap.github.io/peerdash/
-- Source and plugin: https://github.com/yellowcap/peerdash
-- Design and roadmap: https://github.com/yellowcap/peerdash/blob/main/PLAN.md
+- App: https://developmentseed.org/peerdash/
+- Source and plugin: https://github.com/developmentseed/peerdash
+- Design and roadmap: https://github.com/developmentseed/peerdash/blob/main/PLAN.md

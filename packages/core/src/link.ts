@@ -6,7 +6,7 @@
 // connection handshake. The room name on the public signalling relays is
 // derived from the key, so it reveals neither the canvas nor the key.
 
-export const DEFAULT_APP_URL = "https://yellowcap.github.io/peerdash/";
+export const DEFAULT_APP_URL = "https://developmentseed.org/peerdash/";
 
 export function generateKey(): string {
   const bytes = crypto.getRandomValues(new Uint8Array(16));
@@ -21,7 +21,7 @@ export async function roomIdFor(key: string): Promise<string> {
   return Array.from(new Uint8Array(digest).slice(0, 12), (b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-/** `appUrl` is the web app's address, e.g. `https://yellowcap.github.io/peerdash/`. */
+/** `appUrl` is the web app's address, e.g. `https://developmentseed.org/peerdash/`. */
 export function shareLink(appUrl: string, canvasId: string, key: string): string {
   return `${appUrl.replace(/#.*$/, "")}#/join/${encodeURIComponent(canvasId)}/${key}`;
 }

@@ -16,9 +16,9 @@ peer: it reads the canvas and adds or changes widgets while you watch.
 - **HTML widgets.** The agent (or you) can put any HTML on the canvas. It runs
   in a sandbox with no network access unless you allow it.
 
-App: <https://yellowcap.github.io/peerdash/>
+App: <https://developmentseed.org/peerdash/>
 
-For AI agents: <https://yellowcap.github.io/peerdash/llms.txt>
+For AI agents: <https://developmentseed.org/peerdash/llms.txt>
 ([llms.txt v2](https://llmstxt.org/)). It tells an agent how to install the
 plugin and how to make or join a canvas. The full guide is
 [`index.md`](packages/web/public/index.md).
@@ -28,14 +28,14 @@ plugin and how to make or join a canvas. The full guide is
 Install the plugin from this repository:
 
 ```
-/plugin marketplace add yellowcap/peerdash
+/plugin marketplace add developmentseed/peerdash
 /plugin install peerdash@peerdash
 ```
 
 Or from a shell:
 
 ```bash
-claude plugin marketplace add yellowcap/peerdash && claude plugin install peerdash@peerdash
+claude plugin marketplace add developmentseed/peerdash && claude plugin install peerdash@peerdash
 ```
 
 Then start a new Claude Code session and ask, for example:

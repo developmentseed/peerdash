@@ -3,8 +3,8 @@
   "version": "0.2.0",
   "description": "Join a peerdash canvas as a live peer: read it and add or edit notes and HTML widgets while people watch in their browser.",
   "author": { "name": "Daniel Wiesmann" },
-  "homepage": "https://github.com/yellowcap/peerdash",
-  "repository": "https://github.com/yellowcap/peerdash",
+  "homepage": "https://github.com/developmentseed/peerdash",
+  "repository": "https://github.com/developmentseed/peerdash",
   "license": "MIT",
   "keywords": ["canvas", "dashboard", "peer-to-peer", "local-first", "collaboration"]
 }
