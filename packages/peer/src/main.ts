@@ -3,7 +3,7 @@
 // Environment:
 //   PEERDASH_HOME     where canvases and room keys are kept (default ~/.peerdash)
 //   PEERDASH_NAME     name shown to other peers (default "Claude")
-//   PEERDASH_APP_URL  web app address used in share links (default GitHub Pages)
+//   PEERDASH_APP_URL  web app address used in share links (default https://developmentseed.org/peerdash/)
 
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { RTCPeerConnection } from "werift";

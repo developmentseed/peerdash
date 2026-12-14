@@ -87,10 +87,10 @@ v1 supports chat apps that can start a local MCP server:
 ### User flow
 
 ```
-> /plugin marketplace add <owner>/peerdash
+> /plugin marketplace add developmentseed/peerdash
 > /plugin install peerdash@peerdash
 > Make me a dashboard of our open GitHub issues by label.
-  … Claude calls new_dashboard → "Open https://<owner>.github.io/peerdash/#/join/…"
+  … Claude calls new_dashboard → "Open https://developmentseed.org/peerdash/#/join/…"
   … the user opens the link; widgets appear as Claude makes them
 > Make the chart I selected bigger and add a legend.
   … Claude reads the user's selection from presence and edits that widget
@@ -98,7 +98,7 @@ v1 supports chat apps that can start a local MCP server:
 
 The docs do not say that "install the peerdash plugin" in plain words works.
 The README gives the two commands. A shell version for copy and paste:
-`claude plugin marketplace add <owner>/peerdash && claude plugin install peerdash@peerdash`.
+`claude plugin marketplace add developmentseed/peerdash && claude plugin install peerdash@peerdash`.
 
 ## The plugin
 
